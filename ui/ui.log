@@ -1,0 +1,694 @@
+nohup: ignoring input
+   ▲ Next.js 14.1.0
+   - Local:        http://localhost:1074
+
+ ✓ Ready in 2s
+ ○ Compiling / ...
+ ✓ Compiled / in 1100ms (432 modules)
+ ✓ Compiled in 161ms (223 modules)
+ ⨯ ./src/app/page.tsx
+Error: 
+  [31mx[0m Expected ';', '}' or <eof>
+     ,-[[36;1;4m/root/Etiket-project/prestige-club/ui/src/app/page.tsx[0m:138:1]
+ [2m138[0m |             goals: normalizedGoals,
+ [2m139[0m |             score_selfGrowth: normalizedScore,
+ [2m140[0m |           };
+ [2m141[0m | [31;1m,[0m[31;1m-[0m[31;1m>[0m         method: 'POST',
+ [2m142[0m | [31;1m|[0m[31;1m-[0m[31;1m>[0m         headers: { 'Content-Type': 'application/json' },
+     : [31;1m`[0m[31;1m---[0m[33;1m               ^[0m
+     : [31;1m`[0m[31;1m---[0m[31;1m-[0m [31;1mThis is the expression part of an expression statement[0m
+ [2m143[0m |             body: JSON.stringify(payload),
+ [2m144[0m |           });
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/app/page.tsx
+ ○ Compiling /_error ...
+ ⨯ ./src/app/page.tsx
+Error: 
+  [31mx[0m Expected ';', '}' or <eof>
+     ,-[[36;1;4m/root/Etiket-project/prestige-club/ui/src/app/page.tsx[0m:138:1]
+ [2m138[0m |             goals: normalizedGoals,
+ [2m139[0m |             score_selfGrowth: normalizedScore,
+ [2m140[0m |           };
+ [2m141[0m | [31;1m,[0m[31;1m-[0m[31;1m>[0m         method: 'POST',
+ [2m142[0m | [31;1m|[0m[31;1m-[0m[31;1m>[0m         headers: { 'Content-Type': 'application/json' },
+     : [31;1m`[0m[31;1m---[0m[33;1m               ^[0m
+     : [31;1m`[0m[31;1m---[0m[31;1m-[0m [31;1mThis is the expression part of an expression statement[0m
+ [2m143[0m |             body: JSON.stringify(payload),
+ [2m144[0m |           });
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/app/page.tsx
+ ⨯ ./src/app/page.tsx
+Error: 
+  [31mx[0m Expected ';', '}' or <eof>
+     ,-[[36;1;4m/root/Etiket-project/prestige-club/ui/src/app/page.tsx[0m:138:1]
+ [2m138[0m |             goals: normalizedGoals,
+ [2m139[0m |             score_selfGrowth: normalizedScore,
+ [2m140[0m |           };
+ [2m141[0m | [31;1m,[0m[31;1m-[0m[31;1m>[0m         method: 'POST',
+ [2m142[0m | [31;1m|[0m[31;1m-[0m[31;1m>[0m         headers: { 'Content-Type': 'application/json' },
+     : [31;1m`[0m[31;1m---[0m[33;1m               ^[0m
+     : [31;1m`[0m[31;1m---[0m[31;1m-[0m [31;1mThis is the expression part of an expression statement[0m
+ [2m143[0m |             body: JSON.stringify(payload),
+ [2m144[0m |           });
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/app/page.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ ./src/app/page.tsx
+Error: 
+  [31mx[0m Expected ';', '}' or <eof>
+     ,-[[36;1;4m/root/Etiket-project/prestige-club/ui/src/app/page.tsx[0m:138:1]
+ [2m138[0m |             goals: normalizedGoals,
+ [2m139[0m |             score_selfGrowth: normalizedScore,
+ [2m140[0m |           };
+ [2m141[0m | [31;1m,[0m[31;1m-[0m[31;1m>[0m         method: 'POST',
+ [2m142[0m | [31;1m|[0m[31;1m-[0m[31;1m>[0m         headers: { 'Content-Type': 'application/json' },
+     : [31;1m`[0m[31;1m---[0m[33;1m               ^[0m
+     : [31;1m`[0m[31;1m---[0m[31;1m-[0m [31;1mThis is the expression part of an expression statement[0m
+ [2m143[0m |             body: JSON.stringify(payload),
+ [2m144[0m |           });
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/app/page.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ ./src/app/page.tsx
+Error: 
+  [31mx[0m Expected a semicolon
+     ,-[[36;1;4m/root/Etiket-project/prestige-club/ui/src/app/page.tsx[0m:155:1]
+ [2m155[0m |       setForm(DEFAULT_FORM);
+ [2m156[0m |       await fetchUsers();
+ [2m157[0m |       setSelectedUserId(created.id);
+ [2m158[0m |     } catch (err) {
+     : [31;1m      ^^^^^[0m
+ [2m159[0m |       setError((err as Error).message);
+ [2m160[0m |     } finally {
+ [2m161[0m |       setLoading(false);
+     `----
+
+  [31mx[0m Return statement is not allowed here
+     ,-[[36;1;4m/root/Etiket-project/prestige-club/ui/src/app/page.tsx[0m:179:1]
+ [2m179[0m |         }
+ [2m180[0m |       }
+ [2m181[0m |     
+ [2m182[0m | [31;1m,[0m[31;1m-[0m[31;1m>[0m   return (
+ [2m183[0m | [31;1m|[0m       <div className="min-h-screen bg-[radial-gradient(circle_at_top_left,_rgba(59,130,246,0.18),_transparent_25%),radial-gradient(circle_at_bottom_right,_rgba(56,189,248,0.14),_transparent_25%),#020617] text-slate-100">
+ [2m184[0m | [31;1m|[0m         <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+ [2m185[0m | [31;1m|[0m           <header className="mb-8 rounded-3xl border border-white/10 bg-white/5 p-8 shadow-glass backdrop-blur-xl">
+ [2m186[0m | [31;1m|[0m             <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+ [2m187[0m | [31;1m|[0m               <div>
+ [2m188[0m | [31;1m|[0m                 <p className="text-sm uppercase tracking-[0.4em] text-cyan-300/80">Prestige Club Lab</p>
+ [2m189[0m | [31;1m|[0m                 <h1 className="mt-3 text-4xl font-semibold tracking-tight text-white sm:text-5xl">User matching experiment</h1>
+ [2m190[0m | [31;1m|[0m                 <p className="mt-4 max-w-2xl text-slate-300 sm:text-lg">A polished test UI for the Prestige Club matching service. Create users, view the dataset, and explore top compatibility matches in lab mode.</p>
+ [2m191[0m | [31;1m|[0m               </div>
+ [2m192[0m | [31;1m|[0m               <div className="grid gap-4 sm:grid-cols-3">
+ [2m193[0m | [31;1m|[0m                 <div className="rounded-3xl border border-white/10 bg-slate-900/80 p-5 shadow-sm">
+ [2m194[0m | [31;1m|[0m                   <p className="text-sm text-slate-400">Total users</p>
+ [2m195[0m | [31;1m|[0m                   <p className="mt-3 text-3xl font-semibold text-white">{totalUsers}</p>
+ [2m196[0m | [31;1m|[0m                 </div>
+ [2m197[0m | [31;1m|[0m                 <div className="rounded-3xl border border-white/10 bg-slate-900/80 p-5 shadow-sm">
+ [2m198[0m | [31;1m|[0m                   <p className="text-sm text-slate-400">Selected user</p>
+ [2m199[0m | [31;1m|[0m                   <p className="mt-3 text-3xl font-semibold text-white">{selectedUserId ? 'Ready' : 'None'}</p>
+ [2m200[0m | [31;1m|[0m                 </div>
+ [2m201[0m | [31;1m|[0m                 <div className="rounded-3xl border border-white/10 bg-slate-900/80 p-5 shadow-sm">
+ [2m202[0m | [31;1m|[0m                   <p className="text-sm text-slate-400">Latest visitor</p>
+ [2m203[0m | [31;1m|[0m                   <p className="mt-3 text-xl font-semibold text-white">{latestUser?.name ?? 'No users yet'}</p>
+ [2m204[0m | [31;1m|[0m                 </div>
+ [2m205[0m | [31;1m|[0m               </div>
+ [2m206[0m | [31;1m|[0m             </div>
+ [2m207[0m | [31;1m|[0m           </header>
+ [2m208[0m | [31;1m|[0m   
+ [2m209[0m | [31;1m|[0m           {notification ? (
+ [2m210[0m | [31;1m|[0m             <div className="mb-6 rounded-3xl border border-emerald-500/20 bg-emerald-500/10 p-4 text-emerald-100 shadow-sm">
+ [2m211[0m | [31;1m|[0m               {notification}
+ [2m212[0m | [31;1m|[0m             </div>
+ [2m213[0m | [31;1m|[0m           ) : null}
+ [2m214[0m | [31;1m|[0m   
+ [2m215[0m | [31;1m|[0m           {formError ? (
+ [2m216[0m | [31;1m|[0m             <div className="mb-6 rounded-3xl border border-amber-500/20 bg-amber-500/10 p-4 text-amber-100 shadow-sm">
+ [2m217[0m | [31;1m|[0m               {formError}
+ [2m218[0m | [31;1m|[0m             </div>
+ [2m219[0m | [31;1m|[0m           ) : null}
+ [2m220[0m | [31;1m|[0m   
+ [2m221[0m | [31;1m|[0m           {error ? (
+ [2m222[0m | [31;1m|[0m             <div className="mb-6 rounded-3xl border border-rose-500/20 bg-rose-500/10 p-4 text-rose-100 shadow-sm">
+ [2m223[0m | [31;1m|[0m               {error}
+ [2m224[0m | [31;1m|[0m             </div>
+ [2m225[0m | [31;1m|[0m           ) : null}
+ [2m226[0m | [31;1m|[0m   
+ [2m227[0m | [31;1m|[0m           <div className="grid gap-6 xl:grid-cols-[1.1fr_0.9fr]">
+ [2m228[0m | [31;1m|[0m             <section className="space-y-6 rounded-3xl border border-white/10 bg-slate-900/80 p-6 shadow-glass">
+ [2m229[0m | [31;1m|[0m               <div className="flex items-center justify-between gap-4">
+ [2m230[0m | [31;1m|[0m                 <div>
+ [2m231[0m | [31;1m|[0m                   <p className="text-sm text-cyan-300/80">Experiment Control</p>
+ [2m232[0m | [31;1m|[0m                   <h2 className="mt-2 text-2xl font-semibold text-white">Create a test user</h2>
+ [2m233[0m | [31;1m|[0m                 </div>
+ [2m234[0m | [31;1m|[0m                 <div className="rounded-2xl bg-slate-800/90 px-4 py-2 text-sm text-slate-300">Lab mode interface</div>
+ [2m235[0m | [31;1m|[0m               </div>
+ [2m236[0m | [31;1m|[0m   
+ [2m237[0m | [31;1m|[0m               <form className="grid gap-4" onSubmit={createUser}>
+ [2m238[0m | [31;1m|[0m                 <div className="grid gap-4 sm:grid-cols-2">
+ [2m239[0m | [31;1m|[0m                   <label className="space-y-2 text-sm text-slate-300">
+ [2m240[0m | [31;1m|[0m                     Name
+ [2m241[0m | [31;1m|[0m                     <input
+ [2m242[0m | [31;1m|[0m                       required
+ [2m243[0m | [31;1m|[0m                       value={form.name}
+ [2m244[0m | [31;1m|[0m                       onChange={(event) => setForm({ ...form, name: event.target.value })}
+ [2m245[0m | [31;1m|[0m                       className="w-full rounded-2xl border border-white/10 bg-slate-950/90 px-4 py-3 text-white outline-none transition focus:border-cyan-300/70"
+ [2m246[0m | [31;1m|[0m                       placeholder="Enter name"
+ [2m247[0m | [31;1m|[0m                     />
+ [2m248[0m | [31;1m|[0m                   </label>
+ [2m249[0m | [31;1m|[0m                   <label className="space-y-2 text-sm text-slate-300">
+ [2m250[0m | [31;1m|[0m                     City
+ [2m251[0m | [31;1m|[0m                     <input
+ [2m252[0m | [31;1m|[0m                       required
+ [2m253[0m | [31;1m|[0m                       value={form.city}
+ [2m254[0m | [31;1m|[0m                       onChange={(event) => setForm({ ...form, city: event.target.value })}
+ [2m255[0m | [31;1m|[0m                       className="w-full rounded-2xl border border-white/10 bg-slate-950/90 px-4 py-3 text-white outline-none transition focus:border-cyan-300/70"
+ [2m256[0m | [31;1m|[0m                       placeholder="Enter city"
+ [2m257[0m | [31;1m|[0m                     />
+ [2m258[0m | [31;1m|[0m                   </label>
+ [2m259[0m | [31;1m|[0m                 </div>
+ [2m260[0m | [31;1m|[0m   
+ [2m261[0m | [31;1m|[0m                 <div className="grid gap-4 sm:grid-cols-3">
+ [2m262[0m | [31;1m|[0m                   <label className="space-y-2 text-sm text-slate-300">
+ [2m263[0m | [31;1m|[0m                     Age
+ [2m264[0m | [31;1m|[0m                     <input
+ [2m265[0m | [31;1m|[0m                       type="number"
+ [2m266[0m | [31;1m|[0m                       min={16}
+ [2m267[0m | [31;1m|[0m                       value={form.age}
+ [2m268[0m | [31;1m|[0m                       onChange={(event) => setForm({ ...form, age: Number(event.target.value) })}
+ [2m269[0m | [31;1m|[0m                       className="w-full rounded-2xl border border-white/10 bg-slate-950/90 px-4 py-3 text-white outline-none transition focus:border-cyan-300/70"
+ [2m270[0m | [31;1m|[0m                     />
+ [2m271[0m | [31;1m|[0m                   </label>
+ [2m272[0m | [31;1m|[0m                   <label className="space-y-2 text-sm text-slate-300">
+ [2m273[0m | [31;1m|[0m                     Education level
+ [2m274[0m | [31;1m|[0m                     <select
+ [2m275[0m | [31;1m|[0m                       value={form.educationLevel}
+ [2m276[0m | [31;1m|[0m                       onChange={(event) => setForm({ ...form, educationLevel: event.target.value })}
+ [2m277[0m | [31;1m|[0m                       className="w-full rounded-2xl border border-white/10 bg-slate-950/90 px-4 py-3 text-white outline-none transition focus:border-cyan-300/70"
+ [2m278[0m | [31;1m|[0m                     >
+ [2m279[0m | [31;1m|[0m                       {EDUCATION_LEVELS.map((item) => (
+ [2m280[0m | [31;1m|[0m                         <option key={item.value} value={item.value}>
+ [2m281[0m | [31;1m|[0m                           {item.label}
+ [2m282[0m | [31;1m|[0m                         </option>
+ [2m283[0m | [31;1m|[0m                       ))}
+ [2m284[0m | [31;1m|[0m                     </select>
+ [2m285[0m | [31;1m|[0m                   </label>
+ [2m286[0m | [31;1m|[0m                   <label className="space-y-2 text-sm text-slate-300">
+ [2m287[0m | [31;1m|[0m                     Self-growth score
+ [2m288[0m | [31;1m|[0m                     <input
+ [2m289[0m | [31;1m|[0m                       type="range"
+ [2m290[0m | [31;1m|[0m                       min={0}
+ [2m291[0m | [31;1m|[0m                       max={100}
+ [2m292[0m | [31;1m|[0m                       step={1}
+ [2m293[0m | [31;1m|[0m                       value={form.score_selfGrowth}
+ [2m294[0m | [31;1m|[0m                       onChange={(event) => setForm({ ...form, score_selfGrowth: Number(event.target.value) })}
+ [2m295[0m | [31;1m|[0m                       className="w-full"
+ [2m296[0m | [31;1m|[0m                     />
+ [2m297[0m | [31;1m|[0m                     <div className="text-right text-sm text-slate-300">{form.score_selfGrowth}</div>
+ [2m298[0m | [31;1m|[0m                   </label>
+ [2m299[0m | [31;1m|[0m                 </div>
+ [2m300[0m | [31;1m|[0m   
+ [2m301[0m | [31;1m|[0m                 <label className="space-y-2 text-sm text-slate-300">
+ [2m302[0m | [31;1m|[0m                   Goals (comma separated)
+ [2m303[0m | [31;1m|[0m                   <input
+ [2m304[0m | [31;1m|[0m                       required
+ [2m305[0m | [31;1m|[0m                     placeholder="career, health, creativity"
+ [2m306[0m | [31;1m|[0m                   />
+ [2m307[0m | [31;1m|[0m                 </label>
+ [2m308[0m | [31;1m|[0m   
+ [2m309[0m | [31;1m|[0m                 <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+ [2m310[0m | [31;1m|[0m                   <p className="text-sm text-slate-400">Use this panel to simulate matching data quickly.</p>
+ [2m311[0m | [31;1m|[0m                   <button
+ [2m312[0m | [31;1m|[0m                     type="submit"
+ [2m313[0m | [31;1m|[0m                     disabled={loading}
+ [2m314[0m | [31;1m|[0m                     className="inline-flex items-center justify-center rounded-3xl bg-cyan-400 px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-300 disabled:cursor-not-allowed disabled:opacity-50"
+ [2m315[0m | [31;1m|[0m                   >
+ [2m316[0m | [31;1m|[0m                     {loading ? 'Saving...' : 'Create user'}
+ [2m317[0m | [31;1m|[0m                   </button>
+ [2m318[0m | [31;1m|[0m                 </div>
+ [2m319[0m | [31;1m|[0m               </form>
+ [2m320[0m | [31;1m|[0m             </section>
+ [2m321[0m | [31;1m|[0m   
+ [2m322[0m | [31;1m|[0m             <section className="space-y-6 rounded-3xl border border-white/10 bg-slate-900/80 p-6 shadow-glass">
+ [2m323[0m | [31;1m|[0m               <div>
+ [2m324[0m | [31;1m|[0m                 <p className="text-sm text-cyan-300/80">Match Explorer</p>
+ [2m325[0m | [31;1m|[0m                 <h2 className="mt-2 text-2xl font-semibold text-white">Inspect compatibility</h2>
+ [2m326[0m | [31;1m|[0m               </div>
+ [2m327[0m | [31;1m|[0m               <div className="grid gap-4">
+ [2m328[0m | [31;1m|[0m                 <label className="space-y-2 text-sm text-slate-300">
+ [2m329[0m | [31;1m|[0m                   Choose a user
+ [2m330[0m | [31;1m|[0m                   <select
+ [2m331[0m | [31;1m|[0m                     value={selectedUserId}
+ [2m332[0m | [31;1m|[0m                     onChange={(event) => setSelectedUserId(event.target.value)}
+ [2m333[0m | [31;1m|[0m                     className="w-full rounded-2xl border border-white/10 bg-slate-950/90 px-4 py-3 text-white outline-none transition focus:border-cyan-300/70"
+ [2m334[0m | [31;1m|[0m                   >
+ [2m335[0m | [31;1m|[0m                     <option value="">Select a user</option>
+ [2m336[0m | [31;1m|[0m                     {users.map((user) => (
+ [2m337[0m | [31;1m|[0m                       <option key={user.id} value={user.id}>
+ [2m338[0m | [31;1m|[0m                         {user.name} · {user.city} · {user.age}y
+ [2m339[0m | [31;1m|[0m                       </option>
+ [2m340[0m | [31;1m|[0m                     ))}
+ [2m341[0m | [31;1m|[0m                   </select>
+ [2m342[0m | [31;1m|[0m                 </label>
+ [2m343[0m | [31;1m|[0m                 <div className="rounded-3xl border border-white/10 bg-slate-950/80 p-5 shadow-sm">
+ [2m344[0m | [31;1m|[0m                   <div className="flex items-center justify-between gap-3">
+ [2m345[0m | [31;1m|[0m                     <div>
+ [2m346[0m | [31;1m|[0m                       <p className="text-sm text-slate-400">Top 3 compatible users</p>
+ [2m347[0m | [31;1m|[0m                       <p className="mt-1 text-lg font-semibold text-white">Match score preview</p>
+ [2m348[0m | [31;1m|[0m                     </div>
+ [2m349[0m | [31;1m|[0m                     <button
+ [2m350[0m | [31;1m|[0m                       type="button"
+ [2m351[0m | [31;1m|[0m                       onClick={() => selectedUserId && fetchMatches(selectedUserId)}
+ [2m352[0m | [31;1m|[0m                       className="rounded-3xl bg-white/10 px-4 py-2 text-sm text-slate-200 transition hover:bg-white/20 disabled:opacity-50"
+ [2m353[0m | [31;1m|[0m                       disabled={!selectedUserId || loading}
+ [2m354[0m | [31;1m|[0m                     >
+ [2m355[0m | [31;1m|[0m                       Refresh
+ [2m356[0m | [31;1m|[0m                     </button>
+ [2m357[0m | [31;1m|[0m                   </div>
+ [2m358[0m | [31;1m|[0m                   {matches.length === 0 ? (
+ [2m359[0m | [31;1m|[0m                     <p className="mt-6 text-sm text-slate-400">Choose a user to view top matches.</p>
+ [2m360[0m | [31;1m|[0m                   ) : (
+ [2m361[0m | [31;1m|[0m                     <div className="mt-6 space-y-4">
+ [2m362[0m | [31;1m|[0m                       {matches.map((match, index) => (
+ [2m363[0m | [31;1m|[0m                         <div key={match.id} className="rounded-3xl border border-white/10 bg-slate-800/80 p-4">
+ [2m364[0m | [31;1m|[0m                           <div className="flex items-center justify-between gap-4">
+ [2m365[0m | [31;1m|[0m                             <div>
+ [2m366[0m | [31;1m|[0m                               <p className="text-sm text-cyan-300">Match {index + 1}</p>
+ [2m367[0m | [31;1m|[0m                               <p className="mt-1 text-lg font-semibold text-white">{match.name}</p>
+ [2m368[0m | [31;1m|[0m                             </div>
+ [2m369[0m | [31;1m|[0m                             <span className="rounded-full bg-cyan-400/15 px-3 py-1 text-sm text-cyan-100">Score preview</span>
+ [2m370[0m | [31;1m|[0m                           </div>
+ [2m371[0m | [31;1m|[0m                           <div className="mt-3 grid gap-3 sm:grid-cols-3">
+ [2m372[0m | [31;1m|[0m                             <div className="rounded-2xl bg-slate-900/90 p-3 text-sm text-slate-300">
+ [2m373[0m | [31;1m|[0m                               <p className="font-semibold text-white">City</p>
+ [2m374[0m | [31;1m|[0m                               <p>{match.city}</p>
+ [2m375[0m | [31;1m|[0m                             </div>
+ [2m376[0m | [31;1m|[0m                             <div className="rounded-2xl bg-slate-900/90 p-3 text-sm text-slate-300">
+ [2m377[0m | [31;1m|[0m                               <p className="font-semibold text-white">Goals</p>
+ [2m378[0m | [31;1m|[0m                               <p>{match.goals.join(', ') || '—'}</p>
+ [2m379[0m | [31;1m|[0m                             </div>
+ [2m380[0m | [31;1m|[0m                             <div className="rounded-2xl bg-slate-900/90 p-3 text-sm text-slate-300">
+ [2m381[0m | [31;1m|[0m                               <p className="font-semibold text-white">Score</p>
+ [2m382[0m | [31;1m|[0m                               <p>{match.compatibilityScore?.toFixed(1) ?? 'N/A'}</p>
+ [2m383[0m | [31;1m|[0m                             </div>
+ [2m384[0m | [31;1m|[0m                           </div>
+ [2m385[0m | [31;1m|[0m                         </div>
+ [2m386[0m | [31;1m|[0m                       ))}
+ [2m387[0m | [31;1m|[0m                     </div>
+ [2m388[0m | [31;1m|[0m                   )}
+ [2m389[0m | [31;1m|[0m                 </div>
+ [2m390[0m | [31;1m|[0m               </div>
+ [2m391[0m | [31;1m|[0m             </section>
+ [2m392[0m | [31;1m|[0m           </div>
+ [2m393[0m | [31;1m|[0m   
+ [2m394[0m | [31;1m|[0m           <section className="mt-8 rounded-3xl border border-white/10 bg-slate-900/80 p-6 shadow-glass">
+ [2m395[0m | [31;1m|[0m             <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+ [2m396[0m | [31;1m|[0m               <div>
+ [2m397[0m | [31;1m|[0m                 <p className="text-sm text-cyan-300/80">Dataset</p>
+ [2m398[0m | [31;1m|[0m                 <h2 className="mt-2 text-2xl font-semibold text-white">Live users table</h2>
+ [2m399[0m | [31;1m|[0m                 <p className="mt-2 text-sm text-slate-400">Refresh the dataset to inspect new test users and verify the matching flow.</p>
+ [2m400[0m | [31;1m|[0m               </div>
+ [2m401[0m | [31;1m|[0m               <button
+ [2m402[0m | [31;1m|[0m                 onClick={fetchUsers}
+ [2m403[0m | [31;1m|[0m                 className="inline-flex items-center justify-center rounded-3xl bg-cyan-400 px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-300"
+ [2m404[0m | [31;1m|[0m               >
+ [2m405[0m | [31;1m|[0m                 Refresh users
+ [2m406[0m | [31;1m|[0m               </button>
+ [2m407[0m | [31;1m|[0m             </div>
+ [2m408[0m | [31;1m|[0m   
+ [2m409[0m | [31;1m|[0m             <div className="mt-6 overflow-hidden rounded-3xl border border-white/10 bg-slate-950/80">
+ [2m410[0m | [31;1m|[0m               <table className="min-w-full border-separate border-spacing-0 text-left text-sm text-slate-300">
+ [2m411[0m | [31;1m|[0m                 <thead className="bg-slate-950/90 text-slate-400">
+ [2m412[0m | [31;1m|[0m                   <tr>
+ [2m413[0m | [31;1m|[0m                     <th className="px-5 py-4">Name</th>
+ [2m414[0m | [31;1m|[0m                     <th className="px-5 py-4">City</th>
+ [2m415[0m | [31;1m|[0m                     <th className="px-5 py-4">Age</th>
+ [2m416[0m | [31;1m|[0m                     <th className="px-5 py-4">Growth</th>
+ [2m417[0m | [31;1m|[0m                     <th className="px-5 py-4">Goals</th>
+ [2m418[0m | [31;1m|[0m                     <th className="px-5 py-4">Created</th>
+ [2m419[0m | [31;1m|[0m                   </tr>
+ [2m420[0m | [31;1m|[0m                 </thead>
+ [2m421[0m | [31;1m|[0m                 <tbody>
+ [2m422[0m | [31;1m|[0m                   {users.length === 0 ? (
+ [2m423[0m | [31;1m|[0m                     <tr>
+ [2m424[0m | [31;1m|[0m                       <td colSpan={6} className="px-5 py-10 text-center text-slate-500">No users found. Create a user to get started.</td>
+ [2m425[0m | [31;1m|[0m                     </tr>
+ [2m426[0m | [31;1m|[0m                   ) : (
+ [2m427[0m | [31;1m|[0m                     users.map((user) => (
+ [2m428[0m | [31;1m|[0m                       <tr key={user.id} className="border-t border-white/10 hover:bg-white/5">
+ [2m429[0m | [31;1m|[0m                         <td className="px-5 py-4 font-medium text-white">{user.name}</td>
+ [2m430[0m | [31;1m|[0m                         <td className="px-5 py-4">{user.city}</td>
+ [2m431[0m | [31;1m|[0m                         <td className="px-5 py-4">{user.age}</td>
+ [2m432[0m | [31;1m|[0m                         <td className="px-5 py-4">{user.score_selfGrowth}</td>
+ [2m433[0m | [31;1m|[0m                         <td className="px-5 py-4 max-w-[18rem] truncate">{user.goals.join(', ')}</td>
+ [2m434[0m | [31;1m|[0m                         <td className="px-5 py-4">{formatDate(user.created_at)}</td>
+ [2m435[0m | [31;1m|[0m                       </tr>
+ [2m436[0m | [31;1m|[0m                     ))
+ [2m437[0m | [31;1m|[0m                   )}
+ [2m438[0m | [31;1m|[0m                 </tbody>
+ [2m439[0m | [31;1m|[0m               </table>
+ [2m440[0m | [31;1m|[0m             </div>
+ [2m441[0m | [31;1m|[0m           </section>
+ [2m442[0m | [31;1m|[0m         </div>
+ [2m443[0m | [31;1m|[0m       </div>
+ [2m444[0m | [31;1m`[0m[31;1m-[0m[31;1m>[0m   );
+ [2m445[0m |     }
+     `----
+
+  [31mx[0m Expression expected
+     ,-[[36;1;4m/root/Etiket-project/prestige-club/ui/src/app/page.tsx[0m:442:1]
+ [2m442[0m |       </div>
+ [2m443[0m |     </div>
+ [2m444[0m |   );
+ [2m445[0m | }
+     : [31;1m^[0m
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/app/page.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ ./src/app/page.tsx
+Error: 
+  [31mx[0m Expected a semicolon
+     ,-[[36;1;4m/root/Etiket-project/prestige-club/ui/src/app/page.tsx[0m:155:1]
+ [2m155[0m |       setForm(DEFAULT_FORM);
+ [2m156[0m |       await fetchUsers();
+ [2m157[0m |       setSelectedUserId(created.id);
+ [2m158[0m |     } catch (err) {
+     : [31;1m      ^^^^^[0m
+ [2m159[0m |       setError((err as Error).message);
+ [2m160[0m |     } finally {
+ [2m161[0m |       setLoading(false);
+     `----
+
+  [31mx[0m Return statement is not allowed here
+     ,-[[36;1;4m/root/Etiket-project/prestige-club/ui/src/app/page.tsx[0m:179:1]
+ [2m179[0m |         }
+ [2m180[0m |       }
+ [2m181[0m |     
+ [2m182[0m | [31;1m,[0m[31;1m-[0m[31;1m>[0m   return (
+ [2m183[0m | [31;1m|[0m       <div className="min-h-screen bg-[radial-gradient(circle_at_top_left,_rgba(59,130,246,0.18),_transparent_25%),radial-gradient(circle_at_bottom_right,_rgba(56,189,248,0.14),_transparent_25%),#020617] text-slate-100">
+ [2m184[0m | [31;1m|[0m         <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+ [2m185[0m | [31;1m|[0m           <header className="mb-8 rounded-3xl border border-white/10 bg-white/5 p-8 shadow-glass backdrop-blur-xl">
+ [2m186[0m | [31;1m|[0m             <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+ [2m187[0m | [31;1m|[0m               <div>
+ [2m188[0m | [31;1m|[0m                 <p className="text-sm uppercase tracking-[0.4em] text-cyan-300/80">Prestige Club Lab</p>
+ [2m189[0m | [31;1m|[0m                 <h1 className="mt-3 text-4xl font-semibold tracking-tight text-white sm:text-5xl">User matching experiment</h1>
+ [2m190[0m | [31;1m|[0m                 <p className="mt-4 max-w-2xl text-slate-300 sm:text-lg">A polished test UI for the Prestige Club matching service. Create users, view the dataset, and explore top compatibility matches in lab mode.</p>
+ [2m191[0m | [31;1m|[0m               </div>
+ [2m192[0m | [31;1m|[0m               <div className="grid gap-4 sm:grid-cols-3">
+ [2m193[0m | [31;1m|[0m                 <div className="rounded-3xl border border-white/10 bg-slate-900/80 p-5 shadow-sm">
+ [2m194[0m | [31;1m|[0m                   <p className="text-sm text-slate-400">Total users</p>
+ [2m195[0m | [31;1m|[0m                   <p className="mt-3 text-3xl font-semibold text-white">{totalUsers}</p>
+ [2m196[0m | [31;1m|[0m                 </div>
+ [2m197[0m | [31;1m|[0m                 <div className="rounded-3xl border border-white/10 bg-slate-900/80 p-5 shadow-sm">
+ [2m198[0m | [31;1m|[0m                   <p className="text-sm text-slate-400">Selected user</p>
+ [2m199[0m | [31;1m|[0m                   <p className="mt-3 text-3xl font-semibold text-white">{selectedUserId ? 'Ready' : 'None'}</p>
+ [2m200[0m | [31;1m|[0m                 </div>
+ [2m201[0m | [31;1m|[0m                 <div className="rounded-3xl border border-white/10 bg-slate-900/80 p-5 shadow-sm">
+ [2m202[0m | [31;1m|[0m                   <p className="text-sm text-slate-400">Latest visitor</p>
+ [2m203[0m | [31;1m|[0m                   <p className="mt-3 text-xl font-semibold text-white">{latestUser?.name ?? 'No users yet'}</p>
+ [2m204[0m | [31;1m|[0m                 </div>
+ [2m205[0m | [31;1m|[0m               </div>
+ [2m206[0m | [31;1m|[0m             </div>
+ [2m207[0m | [31;1m|[0m           </header>
+ [2m208[0m | [31;1m|[0m   
+ [2m209[0m | [31;1m|[0m           {notification ? (
+ [2m210[0m | [31;1m|[0m             <div className="mb-6 rounded-3xl border border-emerald-500/20 bg-emerald-500/10 p-4 text-emerald-100 shadow-sm">
+ [2m211[0m | [31;1m|[0m               {notification}
+ [2m212[0m | [31;1m|[0m             </div>
+ [2m213[0m | [31;1m|[0m           ) : null}
+ [2m214[0m | [31;1m|[0m   
+ [2m215[0m | [31;1m|[0m           {formError ? (
+ [2m216[0m | [31;1m|[0m             <div className="mb-6 rounded-3xl border border-amber-500/20 bg-amber-500/10 p-4 text-amber-100 shadow-sm">
+ [2m217[0m | [31;1m|[0m               {formError}
+ [2m218[0m | [31;1m|[0m             </div>
+ [2m219[0m | [31;1m|[0m           ) : null}
+ [2m220[0m | [31;1m|[0m   
+ [2m221[0m | [31;1m|[0m           {error ? (
+ [2m222[0m | [31;1m|[0m             <div className="mb-6 rounded-3xl border border-rose-500/20 bg-rose-500/10 p-4 text-rose-100 shadow-sm">
+ [2m223[0m | [31;1m|[0m               {error}
+ [2m224[0m | [31;1m|[0m             </div>
+ [2m225[0m | [31;1m|[0m           ) : null}
+ [2m226[0m | [31;1m|[0m   
+ [2m227[0m | [31;1m|[0m           <div className="grid gap-6 xl:grid-cols-[1.1fr_0.9fr]">
+ [2m228[0m | [31;1m|[0m             <section className="space-y-6 rounded-3xl border border-white/10 bg-slate-900/80 p-6 shadow-glass">
+ [2m229[0m | [31;1m|[0m               <div className="flex items-center justify-between gap-4">
+ [2m230[0m | [31;1m|[0m                 <div>
+ [2m231[0m | [31;1m|[0m                   <p className="text-sm text-cyan-300/80">Experiment Control</p>
+ [2m232[0m | [31;1m|[0m                   <h2 className="mt-2 text-2xl font-semibold text-white">Create a test user</h2>
+ [2m233[0m | [31;1m|[0m                 </div>
+ [2m234[0m | [31;1m|[0m                 <div className="rounded-2xl bg-slate-800/90 px-4 py-2 text-sm text-slate-300">Lab mode interface</div>
+ [2m235[0m | [31;1m|[0m               </div>
+ [2m236[0m | [31;1m|[0m   
+ [2m237[0m | [31;1m|[0m               <form className="grid gap-4" onSubmit={createUser}>
+ [2m238[0m | [31;1m|[0m                 <div className="grid gap-4 sm:grid-cols-2">
+ [2m239[0m | [31;1m|[0m                   <label className="space-y-2 text-sm text-slate-300">
+ [2m240[0m | [31;1m|[0m                     Name
+ [2m241[0m | [31;1m|[0m                     <input
+ [2m242[0m | [31;1m|[0m                       required
+ [2m243[0m | [31;1m|[0m                       value={form.name}
+ [2m244[0m | [31;1m|[0m                       onChange={(event) => setForm({ ...form, name: event.target.value })}
+ [2m245[0m | [31;1m|[0m                       className="w-full rounded-2xl border border-white/10 bg-slate-950/90 px-4 py-3 text-white outline-none transition focus:border-cyan-300/70"
+ [2m246[0m | [31;1m|[0m                       placeholder="Enter name"
+ [2m247[0m | [31;1m|[0m                     />
+ [2m248[0m | [31;1m|[0m                   </label>
+ [2m249[0m | [31;1m|[0m                   <label className="space-y-2 text-sm text-slate-300">
+ [2m250[0m | [31;1m|[0m                     City
+ [2m251[0m | [31;1m|[0m                     <input
+ [2m252[0m | [31;1m|[0m                       required
+ [2m253[0m | [31;1m|[0m                       value={form.city}
+ [2m254[0m | [31;1m|[0m                       onChange={(event) => setForm({ ...form, city: event.target.value })}
+ [2m255[0m | [31;1m|[0m                       className="w-full rounded-2xl border border-white/10 bg-slate-950/90 px-4 py-3 text-white outline-none transition focus:border-cyan-300/70"
+ [2m256[0m | [31;1m|[0m                       placeholder="Enter city"
+ [2m257[0m | [31;1m|[0m                     />
+ [2m258[0m | [31;1m|[0m                   </label>
+ [2m259[0m | [31;1m|[0m                 </div>
+ [2m260[0m | [31;1m|[0m   
+ [2m261[0m | [31;1m|[0m                 <div className="grid gap-4 sm:grid-cols-3">
+ [2m262[0m | [31;1m|[0m                   <label className="space-y-2 text-sm text-slate-300">
+ [2m263[0m | [31;1m|[0m                     Age
+ [2m264[0m | [31;1m|[0m                     <input
+ [2m265[0m | [31;1m|[0m                       type="number"
+ [2m266[0m | [31;1m|[0m                       min={16}
+ [2m267[0m | [31;1m|[0m                       value={form.age}
+ [2m268[0m | [31;1m|[0m                       onChange={(event) => setForm({ ...form, age: Number(event.target.value) })}
+ [2m269[0m | [31;1m|[0m                       className="w-full rounded-2xl border border-white/10 bg-slate-950/90 px-4 py-3 text-white outline-none transition focus:border-cyan-300/70"
+ [2m270[0m | [31;1m|[0m                     />
+ [2m271[0m | [31;1m|[0m                   </label>
+ [2m272[0m | [31;1m|[0m                   <label className="space-y-2 text-sm text-slate-300">
+ [2m273[0m | [31;1m|[0m                     Education level
+ [2m274[0m | [31;1m|[0m                     <select
+ [2m275[0m | [31;1m|[0m                       value={form.educationLevel}
+ [2m276[0m | [31;1m|[0m                       onChange={(event) => setForm({ ...form, educationLevel: event.target.value })}
+ [2m277[0m | [31;1m|[0m                       className="w-full rounded-2xl border border-white/10 bg-slate-950/90 px-4 py-3 text-white outline-none transition focus:border-cyan-300/70"
+ [2m278[0m | [31;1m|[0m                     >
+ [2m279[0m | [31;1m|[0m                       {EDUCATION_LEVELS.map((item) => (
+ [2m280[0m | [31;1m|[0m                         <option key={item.value} value={item.value}>
+ [2m281[0m | [31;1m|[0m                           {item.label}
+ [2m282[0m | [31;1m|[0m                         </option>
+ [2m283[0m | [31;1m|[0m                       ))}
+ [2m284[0m | [31;1m|[0m                     </select>
+ [2m285[0m | [31;1m|[0m                   </label>
+ [2m286[0m | [31;1m|[0m                   <label className="space-y-2 text-sm text-slate-300">
+ [2m287[0m | [31;1m|[0m                     Self-growth score
+ [2m288[0m | [31;1m|[0m                     <input
+ [2m289[0m | [31;1m|[0m                       type="range"
+ [2m290[0m | [31;1m|[0m                       min={0}
+ [2m291[0m | [31;1m|[0m                       max={100}
+ [2m292[0m | [31;1m|[0m                       step={1}
+ [2m293[0m | [31;1m|[0m                       value={form.score_selfGrowth}
+ [2m294[0m | [31;1m|[0m                       onChange={(event) => setForm({ ...form, score_selfGrowth: Number(event.target.value) })}
+ [2m295[0m | [31;1m|[0m                       className="w-full"
+ [2m296[0m | [31;1m|[0m                     />
+ [2m297[0m | [31;1m|[0m                     <div className="text-right text-sm text-slate-300">{form.score_selfGrowth}</div>
+ [2m298[0m | [31;1m|[0m                   </label>
+ [2m299[0m | [31;1m|[0m                 </div>
+ [2m300[0m | [31;1m|[0m   
+ [2m301[0m | [31;1m|[0m                 <label className="space-y-2 text-sm text-slate-300">
+ [2m302[0m | [31;1m|[0m                   Goals (comma separated)
+ [2m303[0m | [31;1m|[0m                   <input
+ [2m304[0m | [31;1m|[0m                       required
+ [2m305[0m | [31;1m|[0m                     placeholder="career, health, creativity"
+ [2m306[0m | [31;1m|[0m                   />
+ [2m307[0m | [31;1m|[0m                 </label>
+ [2m308[0m | [31;1m|[0m   
+ [2m309[0m | [31;1m|[0m                 <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+ [2m310[0m | [31;1m|[0m                   <p className="text-sm text-slate-400">Use this panel to simulate matching data quickly.</p>
+ [2m311[0m | [31;1m|[0m                   <button
+ [2m312[0m | [31;1m|[0m                     type="submit"
+ [2m313[0m | [31;1m|[0m                     disabled={loading}
+ [2m314[0m | [31;1m|[0m                     className="inline-flex items-center justify-center rounded-3xl bg-cyan-400 px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-300 disabled:cursor-not-allowed disabled:opacity-50"
+ [2m315[0m | [31;1m|[0m                   >
+ [2m316[0m | [31;1m|[0m                     {loading ? 'Saving...' : 'Create user'}
+ [2m317[0m | [31;1m|[0m                   </button>
+ [2m318[0m | [31;1m|[0m                 </div>
+ [2m319[0m | [31;1m|[0m               </form>
+ [2m320[0m | [31;1m|[0m             </section>
+ [2m321[0m | [31;1m|[0m   
+ [2m322[0m | [31;1m|[0m             <section className="space-y-6 rounded-3xl border border-white/10 bg-slate-900/80 p-6 shadow-glass">
+ [2m323[0m | [31;1m|[0m               <div>
+ [2m324[0m | [31;1m|[0m                 <p className="text-sm text-cyan-300/80">Match Explorer</p>
+ [2m325[0m | [31;1m|[0m                 <h2 className="mt-2 text-2xl font-semibold text-white">Inspect compatibility</h2>
+ [2m326[0m | [31;1m|[0m               </div>
+ [2m327[0m | [31;1m|[0m               <div className="grid gap-4">
+ [2m328[0m | [31;1m|[0m                 <label className="space-y-2 text-sm text-slate-300">
+ [2m329[0m | [31;1m|[0m                   Choose a user
+ [2m330[0m | [31;1m|[0m                   <select
+ [2m331[0m | [31;1m|[0m                     value={selectedUserId}
+ [2m332[0m | [31;1m|[0m                     onChange={(event) => setSelectedUserId(event.target.value)}
+ [2m333[0m | [31;1m|[0m                     className="w-full rounded-2xl border border-white/10 bg-slate-950/90 px-4 py-3 text-white outline-none transition focus:border-cyan-300/70"
+ [2m334[0m | [31;1m|[0m                   >
+ [2m335[0m | [31;1m|[0m                     <option value="">Select a user</option>
+ [2m336[0m | [31;1m|[0m                     {users.map((user) => (
+ [2m337[0m | [31;1m|[0m                       <option key={user.id} value={user.id}>
+ [2m338[0m | [31;1m|[0m                         {user.name} · {user.city} · {user.age}y
+ [2m339[0m | [31;1m|[0m                       </option>
+ [2m340[0m | [31;1m|[0m                     ))}
+ [2m341[0m | [31;1m|[0m                   </select>
+ [2m342[0m | [31;1m|[0m                 </label>
+ [2m343[0m | [31;1m|[0m                 <div className="rounded-3xl border border-white/10 bg-slate-950/80 p-5 shadow-sm">
+ [2m344[0m | [31;1m|[0m                   <div className="flex items-center justify-between gap-3">
+ [2m345[0m | [31;1m|[0m                     <div>
+ [2m346[0m | [31;1m|[0m                       <p className="text-sm text-slate-400">Top 3 compatible users</p>
+ [2m347[0m | [31;1m|[0m                       <p className="mt-1 text-lg font-semibold text-white">Match score preview</p>
+ [2m348[0m | [31;1m|[0m                     </div>
+ [2m349[0m | [31;1m|[0m                     <button
+ [2m350[0m | [31;1m|[0m                       type="button"
+ [2m351[0m | [31;1m|[0m                       onClick={() => selectedUserId && fetchMatches(selectedUserId)}
+ [2m352[0m | [31;1m|[0m                       className="rounded-3xl bg-white/10 px-4 py-2 text-sm text-slate-200 transition hover:bg-white/20 disabled:opacity-50"
+ [2m353[0m | [31;1m|[0m                       disabled={!selectedUserId || loading}
+ [2m354[0m | [31;1m|[0m                     >
+ [2m355[0m | [31;1m|[0m                       Refresh
+ [2m356[0m | [31;1m|[0m                     </button>
+ [2m357[0m | [31;1m|[0m                   </div>
+ [2m358[0m | [31;1m|[0m                   {matches.length === 0 ? (
+ [2m359[0m | [31;1m|[0m                     <p className="mt-6 text-sm text-slate-400">Choose a user to view top matches.</p>
+ [2m360[0m | [31;1m|[0m                   ) : (
+ [2m361[0m | [31;1m|[0m                     <div className="mt-6 space-y-4">
+ [2m362[0m | [31;1m|[0m                       {matches.map((match, index) => (
+ [2m363[0m | [31;1m|[0m                         <div key={match.id} className="rounded-3xl border border-white/10 bg-slate-800/80 p-4">
+ [2m364[0m | [31;1m|[0m                           <div className="flex items-center justify-between gap-4">
+ [2m365[0m | [31;1m|[0m                             <div>
+ [2m366[0m | [31;1m|[0m                               <p className="text-sm text-cyan-300">Match {index + 1}</p>
+ [2m367[0m | [31;1m|[0m                               <p className="mt-1 text-lg font-semibold text-white">{match.name}</p>
+ [2m368[0m | [31;1m|[0m                             </div>
+ [2m369[0m | [31;1m|[0m                             <span className="rounded-full bg-cyan-400/15 px-3 py-1 text-sm text-cyan-100">Score preview</span>
+ [2m370[0m | [31;1m|[0m                           </div>
+ [2m371[0m | [31;1m|[0m                           <div className="mt-3 grid gap-3 sm:grid-cols-3">
+ [2m372[0m | [31;1m|[0m                             <div className="rounded-2xl bg-slate-900/90 p-3 text-sm text-slate-300">
+ [2m373[0m | [31;1m|[0m                               <p className="font-semibold text-white">City</p>
+ [2m374[0m | [31;1m|[0m                               <p>{match.city}</p>
+ [2m375[0m | [31;1m|[0m                             </div>
+ [2m376[0m | [31;1m|[0m                             <div className="rounded-2xl bg-slate-900/90 p-3 text-sm text-slate-300">
+ [2m377[0m | [31;1m|[0m                               <p className="font-semibold text-white">Goals</p>
+ [2m378[0m | [31;1m|[0m                               <p>{match.goals.join(', ') || '—'}</p>
+ [2m379[0m | [31;1m|[0m                             </div>
+ [2m380[0m | [31;1m|[0m                             <div className="rounded-2xl bg-slate-900/90 p-3 text-sm text-slate-300">
+ [2m381[0m | [31;1m|[0m                               <p className="font-semibold text-white">Score</p>
+ [2m382[0m | [31;1m|[0m                               <p>{match.compatibilityScore?.toFixed(1) ?? 'N/A'}</p>
+ [2m383[0m | [31;1m|[0m                             </div>
+ [2m384[0m | [31;1m|[0m                           </div>
+ [2m385[0m | [31;1m|[0m                         </div>
+ [2m386[0m | [31;1m|[0m                       ))}
+ [2m387[0m | [31;1m|[0m                     </div>
+ [2m388[0m | [31;1m|[0m                   )}
+ [2m389[0m | [31;1m|[0m                 </div>
+ [2m390[0m | [31;1m|[0m               </div>
+ [2m391[0m | [31;1m|[0m             </section>
+ [2m392[0m | [31;1m|[0m           </div>
+ [2m393[0m | [31;1m|[0m   
+ [2m394[0m | [31;1m|[0m           <section className="mt-8 rounded-3xl border border-white/10 bg-slate-900/80 p-6 shadow-glass">
+ [2m395[0m | [31;1m|[0m             <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+ [2m396[0m | [31;1m|[0m               <div>
+ [2m397[0m | [31;1m|[0m                 <p className="text-sm text-cyan-300/80">Dataset</p>
+ [2m398[0m | [31;1m|[0m                 <h2 className="mt-2 text-2xl font-semibold text-white">Live users table</h2>
+ [2m399[0m | [31;1m|[0m                 <p className="mt-2 text-sm text-slate-400">Refresh the dataset to inspect new test users and verify the matching flow.</p>
+ [2m400[0m | [31;1m|[0m               </div>
+ [2m401[0m | [31;1m|[0m               <button
+ [2m402[0m | [31;1m|[0m                 onClick={fetchUsers}
+ [2m403[0m | [31;1m|[0m                 className="inline-flex items-center justify-center rounded-3xl bg-cyan-400 px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-300"
+ [2m404[0m | [31;1m|[0m               >
+ [2m405[0m | [31;1m|[0m                 Refresh users
+ [2m406[0m | [31;1m|[0m               </button>
+ [2m407[0m | [31;1m|[0m             </div>
+ [2m408[0m | [31;1m|[0m   
+ [2m409[0m | [31;1m|[0m             <div className="mt-6 overflow-hidden rounded-3xl border border-white/10 bg-slate-950/80">
+ [2m410[0m | [31;1m|[0m               <table className="min-w-full border-separate border-spacing-0 text-left text-sm text-slate-300">
+ [2m411[0m | [31;1m|[0m                 <thead className="bg-slate-950/90 text-slate-400">
+ [2m412[0m | [31;1m|[0m                   <tr>
+ [2m413[0m | [31;1m|[0m                     <th className="px-5 py-4">Name</th>
+ [2m414[0m | [31;1m|[0m                     <th className="px-5 py-4">City</th>
+ [2m415[0m | [31;1m|[0m                     <th className="px-5 py-4">Age</th>
+ [2m416[0m | [31;1m|[0m                     <th className="px-5 py-4">Growth</th>
+ [2m417[0m | [31;1m|[0m                     <th className="px-5 py-4">Goals</th>
+ [2m418[0m | [31;1m|[0m                     <th className="px-5 py-4">Created</th>
+ [2m419[0m | [31;1m|[0m                   </tr>
+ [2m420[0m | [31;1m|[0m                 </thead>
+ [2m421[0m | [31;1m|[0m                 <tbody>
+ [2m422[0m | [31;1m|[0m                   {users.length === 0 ? (
+ [2m423[0m | [31;1m|[0m                     <tr>
+ [2m424[0m | [31;1m|[0m                       <td colSpan={6} className="px-5 py-10 text-center text-slate-500">No users found. Create a user to get started.</td>
+ [2m425[0m | [31;1m|[0m                     </tr>
+ [2m426[0m | [31;1m|[0m                   ) : (
+ [2m427[0m | [31;1m|[0m                     users.map((user) => (
+ [2m428[0m | [31;1m|[0m                       <tr key={user.id} className="border-t border-white/10 hover:bg-white/5">
+ [2m429[0m | [31;1m|[0m                         <td className="px-5 py-4 font-medium text-white">{user.name}</td>
+ [2m430[0m | [31;1m|[0m                         <td className="px-5 py-4">{user.city}</td>
+ [2m431[0m | [31;1m|[0m                         <td className="px-5 py-4">{user.age}</td>
+ [2m432[0m | [31;1m|[0m                         <td className="px-5 py-4">{user.score_selfGrowth}</td>
+ [2m433[0m | [31;1m|[0m                         <td className="px-5 py-4 max-w-[18rem] truncate">{user.goals.join(', ')}</td>
+ [2m434[0m | [31;1m|[0m                         <td className="px-5 py-4">{formatDate(user.created_at)}</td>
+ [2m435[0m | [31;1m|[0m                       </tr>
+ [2m436[0m | [31;1m|[0m                     ))
+ [2m437[0m | [31;1m|[0m                   )}
+ [2m438[0m | [31;1m|[0m                 </tbody>
+ [2m439[0m | [31;1m|[0m               </table>
+ [2m440[0m | [31;1m|[0m             </div>
+ [2m441[0m | [31;1m|[0m           </section>
+ [2m442[0m | [31;1m|[0m         </div>
+ [2m443[0m | [31;1m|[0m       </div>
+ [2m444[0m | [31;1m`[0m[31;1m-[0m[31;1m>[0m   );
+ [2m445[0m |     }
+     `----
+
+  [31mx[0m Expression expected
+     ,-[[36;1;4m/root/Etiket-project/prestige-club/ui/src/app/page.tsx[0m:442:1]
+ [2m442[0m |       </div>
+ [2m443[0m |     </div>
+ [2m444[0m |   );
+ [2m445[0m | }
+     : [31;1m^[0m
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/app/page.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ✓ Compiled /not-found in 522ms (600 modules)
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ✓ Compiled in 159ms (600 modules)
